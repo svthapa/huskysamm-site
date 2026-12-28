@@ -570,3 +570,12 @@ input:focus, select:focus, textarea:focus {
   .nav-links.open { display: flex; }
   .form-grid { grid-template-columns: 1fr; }
 }
+
+.card-img.contain {
+  background: var(--surface-alt);
+  padding: 8px;
+}
+
+.card-img.contain img {
+  object-fit: contain;
+}
