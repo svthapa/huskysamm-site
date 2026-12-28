@@ -1,0 +1,25 @@
+{
+  "last_updated": "2026-12-28",
+  "personal_bests": [
+    { "distance": "1 Mile", "time": "5:04", "event": "DSM Night Mile" },
+    { "distance": "5K", "time": "18:58", "event": "Track" },
+    { "distance": "10K", "time": "40:19", "event": "Hillbilly Half" },
+    { "distance": "Half Marathon", "time": "1:26:16", "event": "Hillbilly Half" },
+    { "distance": "Marathon", "time": "3:07:36", "event": "Quad Cities Marathon" },
+    { "distance": "50 Miles", "time": "8:50:00", "event": "Stuffed Turkey 50M" }
+  ],
+  "races": [
+    { "date": "2026-11", "event": "Stuffed Turkey 50M", "category": "Ultra", "distance": "50 Miles", "time": "8:50:00", "highlight": "3rd Overall Men • PR" },
+    { "date": "2026-11", "event": "Hillbilly Half Marathon", "category": "Run", "distance": "13.1 Miles", "time": "1:26:16", "highlight": "1st Age Group • PR" },
+    { "date": "2026-10", "event": "7 Half Marathons in 7 Days (Day 7)", "category": "Run", "distance": "13.1 Miles", "time": "1:30:43", "highlight": "Ada Hayden Finale" },
+    { "date": "2026-09", "event": "Quad Cities Marathon", "category": "Run", "distance": "26.2 Miles", "time": "3:07:36", "highlight": "Marathon PR" },
+    { "date": "2026-08", "event": "2 Ironmans in 2 Days", "category": "Triathlon", "distance": "281.2 Miles", "time": "2 Days", "highlight": "Immigrant Advocacy Project" },
+    { "date": "2026-07", "event": "Muscatine Triathlon", "category": "Triathlon", "distance": "Sprint/Oly", "time": "Official", "highlight": "2nd Age Group" },
+    { "date": "2026-07", "event": "Ames Triathlon", "category": "Triathlon", "distance": "Sprint/Oly", "time": "Official", "highlight": "2nd Age Group" },
+    { "date": "2026-06", "event": "Omaha Olympic Triathlon", "category": "Triathlon", "distance": "Olympic", "time": "Official", "highlight": "Finisher" },
+    { "date": "2026-06", "event": "Clear Lake Triathlon", "category": "Triathlon", "distance": "Triathlon", "time": "Official", "highlight": "Finisher" },
+    { "date": "2026-05", "event": "Ice Age 50M", "category": "Ultra", "distance": "50 Miles", "time": "10:55:00", "highlight": "Trail Ultra Finisher" },
+    { "date": "2026-04", "event": "Drake Half Marathon", "category": "Run", "distance": "13.1 Miles", "time": "1:32:00", "highlight": "Finisher" },
+    { "date": "2026-04", "event": "DSM Night Mile", "category": "Run", "distance": "1 Mile", "time": "5:04", "highlight": "Mile PR" }
+  ]
+}

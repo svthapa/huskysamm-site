@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coaching — huskysamm</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">HUSKYSAMM<span>/</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="coaching.html" class="active">Coaching</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-sm">Work With Me</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">1-on-1 Coaching</span>
+        <h1>Train Strong. Go Far.</h1>
+        <p>Structured, personalized coaching across running, triathlon, and bodybuilding—built around your real schedule so you stay healthy and hit big goals.</p>
+      </div>
+    </section>
+
+    <!-- 3 Coaching Lanes -->
+    <section>
+      <div class="container">
+        <div class="grid-3">
+          <div class="card"><div class="card-body">
+            <span class="tag">5K to 50 Miles</span>
+            <h3>Running</h3>
+            <p>Periodized mileage, threshold &amp; race-pace workouts, fueling strategy, and injury-prevention strength for your first race or next PR.</p>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <span class="tag tag-forest">Sprint to Ironman</span>
+            <h3>Triathlon</h3>
+            <p>Balanced swim, bike, and run volume with brick sessions, pacing execution, and race-day nutrition dialed in without burnout.</p>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <span class="tag">Strength &amp; Hybrid</span>
+            <h3>Bodybuilding</h3>
+            <p>Progressive hypertrophy and heavy barbell fundamentals—either as a standalone physique build or paired with endurance training.</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Client Results</span>
+            <h2>Testimonials</h2>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="quote-card">
+            <span class="tag">Running</span>
+            <blockquote>Kapil went from no running to running his first 10k under an hour then running a half-marathon in 1:52 all in a span of months.</blockquote>
+            <div class="quote-author">Kapil Chaulagain</div>
+            <div class="quote-meta">Half Marathon / Marathon Athlete</div>
+          </div>
+          <div class="quote-card">
+            <span class="tag">Running</span>
+            <blockquote>Shreya also went from no running to running a 10k in an hour and half marathon in 1:59. She ran mostly 11-12 min miles easy during training with few dedicated track and interval sessions.</blockquote>
+            <div class="quote-author">Shreya Poudel</div>
+            <div class="quote-meta">Half Marathon / Marathon Athlete</div>
+          </div>
+          <div class="quote-card">
+            <span class="tag">Running</span>
+            <blockquote>Utsav started his running journey with me and we worked together to set 5k, half, and marathon PRS. He ran a sub-20 5k, 1:35 HM, and 3:24 Marathon all in the same year.</blockquote>
+            <div class="quote-author">Utsav Chalaune</div>
+            <div class="quote-meta">Half Marathon / Marathon Athlete</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coaching Inquiry Form -->
+    <section id="apply">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Get Started</span>
+            <h2>Coaching Inquiry</h2>
+            <p>Tell me what you’re training for and I’ll follow up from <strong>coach@huskysamm.com</strong> within 24–48 hours.</p>
+          </div>
+        </div>
+
+        <form class="form-card" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Replace with your free key from web3forms.com linked to coach@huskysamm.com -->
+          <input type="hidden" name="access_key" value="2719cf4c-63d9-4aac-8606-18c57e2c533a" />
+          <input type="hidden" name="subject" value="New Coaching Inquiry — huskysamm.com" />
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" required placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="discipline">Coaching Focus</label>
+              <select id="discipline" name="discipline" required>
+                <option value="Running">Running (5K – Ultra)</option>
+                <option value="Triathlon">Triathlon (Sprint – Ironman)</option>
+                <option value="Bodybuilding">Bodybuilding / Strength</option>
+                <option value="Hybrid">Hybrid (Endurance + Lifting)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="goal">Target Race or Goal</label>
+              <input id="goal" name="goal" type="text" placeholder="e.g., Fall Marathon, First 70.3, Muscle Gain" />
+            </div>
+            <div class="form-group full">
+              <label for="message">Current Training &amp; Background</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Share your current weekly training, schedule, and what you want to achieve..."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Coaching Inquiry →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong style="color: var(--ink);">HUSKYSAMM</strong> • Anyone can do hard things.</div>
+      <div class="footer-links">
+        <a href="https://instagram.com/huskysamm" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://strava.app.link/UAhdm0Olf9b" target="_blank" rel="noopener">Strava</a>
+        <a href="mailto:coach@huskysamm.com">coach@huskysamm.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

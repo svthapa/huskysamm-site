@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Stories — huskysamm</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">HUSKYSAMM<span>/</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="coaching.html">Coaching</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-sm">Work With Me</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Endurance &amp; Advocacy</span>
+        <h1>Projects &amp; Stories</h1>
+        <p>Every major challenge I take on is about more than miles—it’s a vehicle to tell real stories, raise funds, and prove what’s possible.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <!-- Featured 2 IM in 2 Days + Booklet -->
+        <div class="feature-split" id="ironman-booklet">
+          <div class="card-img">
+            <img src="assets/images/project-ironman.jpg" alt="2 Ironmans in 2 Days cover" />
+          </div>
+          <div>
+            <span class="tag">Featured Project • August 2026</span>
+            <h2 style="font-size: clamp(2.1rem, 4vw, 3.2rem); margin-bottom: 14px;">2 Ironmans in 2 Days</h2>
+            <p style="color: var(--muted); margin-bottom: 14px;">
+              4.8 miles swimming, 224 miles cycling, and 52.4 miles running across 48 hours—completed to raise awareness for the unseen challenges immigrants face while building a life abroad.
+            </p>
+            <p style="color: var(--muted); margin-bottom: 24px;">
+              I put together a full digital booklet covering the training build, nutrition, hour-by-hour breakdown, and the story behind the mission.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <button id="open-booklet" class="btn btn-primary">Read the Booklet →</button>
+              <a href="assets/booklets/2-ironmans-2-days.pdf" download class="btn btn-outline">Download PDF</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Projects -->
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-img"><img src="assets/images/project-7days.jpg" alt="7 Half Marathons in 7 Days" /></div>
+            <div class="card-body">
+              <span class="tag">October 2026</span>
+              <h3>7 Half Marathons in 7 Days</h3>
+              <p>Seven consecutive days of 13.1 miles stacked on top of daily life and training—finishing Day 7 strong at Ada Hayden Park in 1:30:43.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="assets/images/project-nepal.jpg" alt="Marathon for Nepal" /></div>
+            <div class="card-body">
+              <span class="tag tag-forest">October 2025 • Fundraiser</span>
+              <h3>Marathon for Nepal</h3>
+              <p>A fundraising marathon dedicated to relief and community support for Nepal GenZ protest efforts. Raised over $1600 in a week.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Projects -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Next Up</span>
+            <h2>Upcoming Projects</h2>
+            <p>What’s currently on the calendar—reach out if you want to collaborate, sponsor, or run a few miles alongside me.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm">Sponsor a Project →</a>
+        </div>
+        <div class="grid-3">
+          <div class="card"><div class="card-body">
+            <span class="tag">2027 Goal</span>
+            <h3>Sub-3:00 Marathon</h3>
+            <p>A focused speed and threshold block aiming to break 3 hours while keeping my hybrid lifting foundation intact.</p>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <span class="tag tag-forest">In Planning</span>
+            <h3>Multi-Day Ultra Challenge</h3>
+            <p>Next community-backed endurance project—details, route, and cause partner launching soon.</p>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <span class="tag">Long-Term</span>
+            <h3>4,000+ Pull-Up Build</h3>
+            <p>Documenting connective tissue prehab and high-volume bodyweight strength alongside ultra mileage.</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PDF Booklet Modal -->
+  <div id="booklet-modal" class="modal" role="dialog" aria-modal="true" aria-label="2 Ironmans in 2 Days Booklet">
+    <div class="modal-box">
+      <div class="modal-bar">
+        <strong>2 Ironmans in 2 Days — Digital Booklet</strong>
+        <button id="close-booklet" class="btn btn-outline btn-sm">Close ✕</button>
+      </div>
+      <iframe src="assets/booklets/2XIMEndureBeyondBorders.pdf" title="2 Ironmans in 2 Days Booklet"></iframe>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong style="color: var(--ink);">HUSKYSAMM</strong> • Anyone can do hard things.</div>
+      <div class="footer-links">
+        <a href="https://instagram.com/huskysamm" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://strava.app.link/UAhdm0Olf9b" target="_blank" rel="noopener">Strava</a>
+        <a href="mailto:sam@huskysamm.com">sam@huskysamm.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

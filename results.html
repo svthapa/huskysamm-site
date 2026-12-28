@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Races &amp; Results — huskysamm</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">HUSKYSAMM<span>/</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="results.html" class="active">Results</a></li>
+        <li><a href="coaching.html">Coaching</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-sm">Work With Me</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-split">
+        <div>
+          <span class="eyebrow">Performance Log</span>
+          <h1>Races &amp; Results</h1>
+          <p>Official finishes, personal bests, and endurance projects—kept up to date automatically via Strava and race records.</p>
+        </div>
+        <div class="page-hero-img">
+          <img src="assets/images/results.JPG" alt="Sam Thapa crossing a race finish line" />
+        </div>
+      </div>
+    </section>
+
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">All-Time Marks</span>
+            <h2>Personal Bests</h2>
+          </div>
+          <span id="last-updated" class="mono" style="font-size: 0.82rem; color: var(--muted);"></span>
+        </div>
+
+        <div id="pr-grid" class="pr-grid"></div>
+
+        <div class="section-head" style="margin-top: 24px;">
+          <div>
+            <span class="eyebrow">Race Archive</span>
+            <h2>Race Log</h2>
+          </div>
+          <div class="filter-bar" style="margin-bottom: 0;">
+            <button class="filter-btn active" data-filter="All">All</button>
+            <button class="filter-btn" data-filter="Run">Run</button>
+            <button class="filter-btn" data-filter="Ultra">Ultra</button>
+            <button class="filter-btn" data-filter="Triathlon">Triathlon</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Event</th>
+                <th>Type</th>
+                <th>Distance</th>
+                <th>Time</th>
+                <th>Highlight</th>
+              </tr>
+            </thead>
+            <tbody id="results-body">
+              <tr><td colspan="6">Loading race results…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong style="color: var(--ink);">HUSKYSAMM</strong> • Anyone can do hard things.</div>
+      <div class="footer-links">
+        <a href="https://instagram.com/huskysamm" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://strava.app.link/UAhdm0Olf9b" target="_blank" rel="noopener">Strava</a>
+        <a href="mailto:sam@huskysamm.com">sam@huskysamm.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
