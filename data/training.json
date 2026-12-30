@@ -1,0 +1,137 @@
+{
+  "last_updated": "2026-12-30",
+  "plans": [
+    {
+      "id": "plan-hybrid-marathon",
+      "title": "16-Week Hybrid Marathon Blueprint",
+      "discipline": "Hybrid",
+      "level": "Intermediate",
+      "duration": "16 Weeks",
+      "volume": "40\u201355 mi + 3 Lifts",
+      "target": "Sub-3:15 to Sub-3:00",
+      "summary": "Built for runners who refuse to give up strength. Combines two quality run sessions and a progressive long run with three focused hypertrophy and barbell days.",
+      "week": [
+        "Mon: Upper Hypertrophy + Core + 4\u20135 mi Easy",
+        "Tue: Threshold / Track Intervals (7\u20139 mi total)",
+        "Wed: Easy Aerobic 6\u20138 mi + Pull-Up Volume",
+        "Thu: Lower Strength (Squat/RDL) + 5 mi Easy PM",
+        "Fri: Rest or 30 min Mobility & Zone 1 Spin",
+        "Sat: Progressive Long Run (14\u201320 mi w/ Marathon Pace finish)",
+        "Sun: Upper Accessory + 4 mi Shakeout"
+      ]
+    },
+    {
+      "id": "plan-first-half",
+      "title": "12-Week First Half Marathon (Zero to 13.1)",
+      "discipline": "Running",
+      "level": "Beginner",
+      "duration": "12 Weeks",
+      "volume": "18\u201328 mi / wk",
+      "target": "Finish Strong / Sub-2:00",
+      "summary": "Inspired by the exact approach used with first-time half marathoners: mostly truly easy aerobic miles paired with one controlled speed or hill session each week.",
+      "week": [
+        "Mon: Full-Body Strength (40 min) + Core",
+        "Tue: Easy Run 3\u20134 mi (Conversational Pace)",
+        "Wed: Track / Tempo Intro (4\u20135 mi total)",
+        "Thu: Easy Run 3\u20134 mi + Strides",
+        "Fri: Rest / Active Walk",
+        "Sat: Long Run (6\u201312 mi progressive build)",
+        "Sun: Recovery Mobility or Easy Cross-Training"
+      ]
+    },
+    {
+      "id": "plan-tri-builder",
+      "title": "12-Week Sprint & Olympic Triathlon Builder",
+      "discipline": "Triathlon",
+      "level": "Intermediate",
+      "duration": "12 Weeks",
+      "volume": "7\u20139 hrs / wk",
+      "target": "Balanced 3-Sport Engine",
+      "summary": "Structured swim, bike, and run progression with weekly brick workouts and race-day carb fueling practice so you hit T2 with fresh legs.",
+      "week": [
+        "Mon: Swim Technique & Aerobic Sets (2,000m)",
+        "Tue: Bike Sweet-Spot Intervals (60 min) + Core",
+        "Wed: Tempo Run (5\u20136 mi) + Strength Maintenance",
+        "Thu: Open-Water / Threshold Swim (2,200m)",
+        "Fri: Easy Recovery Spin or Rest",
+        "Sat: Long Ride (2\u20132.5 hrs) + 20 min Brick Run",
+        "Sun: Aerobic Long Run (7\u201310 mi)"
+      ]
+    },
+    {
+      "id": "plan-pullup-strength",
+      "title": "8-Week Pull-Up & Durable Tendon Block",
+      "discipline": "Strength",
+      "level": "All Levels",
+      "duration": "8 Weeks",
+      "volume": "3\u20134 Sessions / wk",
+      "target": "First Pull-Up to High Volume",
+      "summary": "High-frequency bodyweight strength and connective-tissue prehab designed to stack alongside endurance mileage without wrecking elbow or shoulder joints.",
+      "week": [
+        "Mon: Weighted or Assisted Pull-Up Progression + Rows",
+        "Tue: Isometric Hangs + Scapular Control (15 min)",
+        "Wed: Push/Pull Hypertrophy + Forearm Prehab",
+        "Thu: Rest from Upper Pulling",
+        "Fri: Sub-Maximal Density Sets (EMOM Pull-Ups)",
+        "Sat: Core Stability & Loaded Carries",
+        "Sun: Full Rest"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "tip-easy-pace",
+      "title": "Keep Easy Days Truly Easy (Why 11\u201312 Min Miles Build 1:59 Halves)",
+      "category": "Pacing & Zones",
+      "readTime": "3 min read",
+      "date": "Dec 2026",
+      "takeaway": "80% of your weekly volume should feel conversational so you actually show up fresh enough to crush your 1\u20132 quality sessions.",
+      "body": "The biggest mistake new and intermediate runners make is turning every run into a medium-hard tempo. When Shreya trained for her first 1:59 half marathon, most of her weekly miles were an easy 11\u201312 min/mi\u2014leaving her legs fresh for dedicated track and interval work. Protect your easy days and your race paces will drop faster without injury."
+    },
+    {
+      "id": "tip-hybrid-stacking",
+      "title": "How to Stack Heavy Lifting With High-Volume Running",
+      "category": "Hybrid Lifting",
+      "readTime": "4 min read",
+      "date": "Dec 2026",
+      "takeaway": "Pair your hardest lower-body lift on the same day as your hard run (hard days hard, easy days easy) instead of spreading fatigue across 6 days.",
+      "body": "If you run intervals on Tuesday and squat heavy on Wednesday, your legs never get a true recovery window. Run your quality session in the morning, refuel with carbs and protein, and hit lower strength in the afternoon\u2014or keep at least 6 hours between sessions. That leaves true easy days genuinely easy."
+    },
+    {
+      "id": "tip-fueling-carbs",
+      "title": "Train Your Gut: Hitting 60\u201390g Carbs/Hr on Long Efforts",
+      "category": "Fueling",
+      "readTime": "3 min read",
+      "date": "Nov 2026",
+      "takeaway": "Never wait until race week to test gels or drink mix\u2014start practicing fueling on every run or ride over 75 minutes.",
+      "body": "From 50-mile ultras to back-to-back Ironmans, nutrition is the fourth discipline. Start at 45\u201360g of carbs per hour during long runs and gradually build toward 75\u201390g/hr using dual-source glucose/fructose mixes or gels. Pair every gel with water and dial in sodium early in warm, humid conditions."
+    },
+    {
+      "id": "tip-brick-execution",
+      "title": "Brick Sessions: Solving Jelly Legs Off the Bike",
+      "category": "Race Execution",
+      "readTime": "3 min read",
+      "date": "Nov 2026",
+      "takeaway": "You don\u2019t need a 10-mile brick every weekend\u201420 minutes at controlled cadence right off the bike teaches your nervous system the transition.",
+      "body": "During the last 10 minutes of your ride, spin at a slightly higher cadence (90+ RPM) in an easier gear to flush your quads. Step off the bike, focus on quick turnover rather than stride length for the first mile, and hold back 10\u201315 seconds per mile until your heart rate settles."
+    },
+    {
+      "id": "tip-back-to-back",
+      "title": "Using Back-to-Back Long Efforts for Ultra & Ironman Durability",
+      "category": "Race Execution",
+      "readTime": "4 min read",
+      "date": "Oct 2026",
+      "takeaway": "Running on pre-fatigued legs at controlled Zone 2 effort builds mental toughness and muscular endurance with lower injury risk than a single massive 30-mile run.",
+      "body": "When prepping for 50-milers or multi-day challenges like 7 Half Marathons in 7 Days, consistency beats hero workouts. Stack a 16-mile Saturday run with an 8\u201310 mile Sunday run at easy effort, prioritize sleep and post-run carbs within 30 minutes, and listen closely to tendon stiffness."
+    },
+    {
+      "id": "tip-taper-mindset",
+      "title": "Surviving Taper Week Without Feeling Flat",
+      "category": "Pacing & Zones",
+      "readTime": "2 min read",
+      "date": "Oct 2026",
+      "takeaway": "Cut total volume by 30\u201350% during race week, but keep short race-pace strides so your legs stay snappy.",
+      "body": "Phantom aches and heavy legs during taper week are completely normal as your body repairs micro-damage and stores glycogen. Don\u2019t panic-test your fitness 4 days before race day\u2014keep your normal routine, add 4x20-second strides on easy runs, hydrate with electrolytes, and trust the work already in the bank."
+    }
+  ]
+}
