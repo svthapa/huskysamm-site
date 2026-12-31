@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "completed": [
     {
       "id": "proj-7hm",
@@ -29,7 +29,8 @@
       "badge": "Jan 1, 2027 • Hybrid Challenge",
       "metric": "26.2 Miles + 1,000 Pull-Ups",
       "description": "Kicking off 2027 by stacking a full 26.2-mile marathon and 1,000 pull-ups on New Year’s Day—putting hybrid endurance and upper-body durability to the ultimate test.",
-      "accent": "orange"
+      "accent": "orange",
+      "image": "assets/images/pullups.jpeg"
     },
     {
       "id": "proj-sub3",
@@ -37,7 +38,8 @@
       "badge": "2027 Goal",
       "metric": "3:07:36 → Sub-3:00",
       "description": "A focused speed and threshold block aiming to break 3 hours while keeping my hybrid lifting foundation intact.",
-      "accent": "orange"
+      "accent": "orange",
+      "image": "assets/images/sub3.PNG"
     },
     {
       "id": "proj-ultra",
@@ -45,7 +47,8 @@
       "badge": "In Planning",
       "metric": "Cause-Driven Endurance",
       "description": "Next community-backed endurance project—details, route, and cause partner launching soon.",
-      "accent": "forest"
+      "accent": "orange",
+      "image": "assets/images/extra1.JPG"
     },
     {
       "id": "proj-4000-pullups",
