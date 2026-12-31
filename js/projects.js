@@ -106,11 +106,17 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     const removeBtn = e.target.closest('.remove-upcoming-btn');
     if (removeBtn) {
+      const target = (projectsData.upcoming || []).find((pr) => pr.id === removeBtn.dataset.id);
+      if (!target) return;
+      const confirmed = window.confirm(`Remove "${target.title}" from Upcoming Projects?`);
+      if (!confirmed) return;
+
       projectsData.upcoming = (projectsData.upcoming || []).filter((pr) => pr.id !== removeBtn.dataset.id);
       persist();
       render();
       showToast('Upcoming project removed. Click Download projects.json to save.');
     }
+
   });
 
   fetch('data/projects.json')
