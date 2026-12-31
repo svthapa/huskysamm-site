@@ -1,10 +1,47 @@
 document.addEventListener('DOMContentLoaded', () => {
+  // Shared Footer (maintained in one place)
+  const footerSlot = document.getElementById('site-footer');
+  if (footerSlot) {
+    footerSlot.innerHTML = `
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div>
+            <strong style="color: #fff;">HUSKYSAMM</strong> • Anyone can do hard things.
+          </div>
+          <div class="footer-links">
+            <a href="https://instagram.com/husky_samm" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://strava.app.link/UAhdm0Olf9b" target="_blank" rel="noopener" class="social-link" aria-label="Strava">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066l-2.084 4.116zm-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169l2.747-5.483z"/>
+              </svg>
+              <span>Strava</span>
+            </a>
+            <a href="mailto:sam@huskysamm.com" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>sam@huskysamm.com</span>
+            </a>
+          </div>
+        </div>
+      </footer>
+    `;
+  }
+
   // Highlight active navigation link
-  const path = window.location.pathname.replace(/\/$/, '') || '/';
+  const path = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '') || '/';
   document.querySelectorAll('.nav-links a[data-page]').forEach((link) => {
     const page = link.dataset.page;
-    const isHome = page === 'index' && (path === '/' || path.endsWith('/index.html'));
-    const isMatch = isHome || path.endsWith('/' + page) || path.endsWith('/' + page + '.html');
+    const isHome = page === 'index' && path === '/';
+    const isMatch = isHome || path === '/' + page || path.endsWith('/' + page) || path.endsWith('/' + page + '.html');
     if (isMatch && !link.classList.contains('btn')) {
       link.classList.add('active');
     }
@@ -68,7 +105,6 @@ document.addEventListener('DOMContentLoaded', () => {
             .join('');
         }
 
-        // Render custom highlight_project from results.json if provided
         const hpEl = document.getElementById('highlight-project-card');
         if (hpEl && data.highlight_project) {
           const hp = data.highlight_project;
@@ -89,7 +125,6 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>`;
         }
 
-        // Combine all races + any separate projects array so "All" shows everything
         const allEntries = [
           ...(data.races || []),
           ...(data.projects || []).map((p) => ({ ...p, category: p.category || 'Project' }))
@@ -143,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
         raceSearch?.addEventListener('input', renderRows);
       })
       .catch(() => {
-        resultsBody.innerHTML = '<tr><td colspan="6">Unable to load data/results.json (run via Live Server or GitHub Pages).</td></tr>';
+        resultsBody.innerHTML = '<tr><td colspan="6">Unable to load data/results.json.</td></tr>';
       });
   }
 });

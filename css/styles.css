@@ -562,3 +562,14 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--a
   .form-grid { grid-template-columns: 1fr; }
   .search-input { margin-left: 0; width: 100%; }
 }
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: color 0.16s ease;
+}
+
+.social-link svg {
+  flex-shrink: 0;
+}

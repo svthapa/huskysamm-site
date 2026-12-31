@@ -4,12 +4,16 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!compGrid && !upGrid) return;
 
   // Coach Mode: localhost only (hidden on live domain)
-  const isCoach = ['localhost', '127.0.0.1'].includes(window.location.hostname);
-  if (isCoach) {
-    document.querySelectorAll('.coach-only').forEach((el) => {
-      el.style.display = el.tagName === 'DIV' ? 'flex' : 'inline-flex';
-    });
+  const COACH_KEY = 'huskysamm'; // change to your own private key
+  const params = new URLSearchParams(window.location.search);
+  const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+  const hasKey = params.get('coach') === COACH_KEY;
+  const isCoach = isLocal || hasKey;
+
+  if (hasKey && window.history.replaceState) {
+    window.history.replaceState({}, '', window.location.pathname);
   }
+
 
   const STORAGE_KEY = 'huskysamm_projects_drafts_v1';
   let serverData = { last_updated: '', completed: [], upcoming: [] };
