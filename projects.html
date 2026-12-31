@@ -30,6 +30,7 @@
       </ul>
     </div>
   </header>
+
   <main>
     <section class="page-hero">
       <div class="container">
@@ -71,26 +72,23 @@
     <section class="section-alt">
       <div class="container">
         <div class="section-head">
-          <!-- Inside your Upcoming Projects .section-head buttons area, add the 2 hidden Coach-Only buttons: -->
-          <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <button id="open-project-studio-btn" class="btn btn-dark btn-sm coach-only" style="display:none;" type="button">+ Add Project</button>
-            <button id="export-projects-btn" class="btn btn-outline btn-sm coach-only" style="display:none;" type="button">Download projects.json</button>
-
-          </div>
-
           <div>
             <span class="eyebrow">Next Up</span>
             <h2>Upcoming Projects</h2>
             <p>What’s currently on the calendar—reach out if you want to collaborate, sponsor, or run a few miles alongside me.</p>
           </div>
-          <a href="/contact" class="btn btn-primary btn-sm">Sponsor a Project →</a>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button id="open-project-studio-btn" class="btn btn-dark btn-sm coach-only" style="display:none;" type="button">+ Add Project</button>
+            <button id="export-projects-btn" class="btn btn-outline btn-sm coach-only" style="display:none;" type="button">Download projects.json</button>
+            <a href="/contact" class="btn btn-primary btn-sm">Sponsor a Project →</a>
+          </div>
         </div>
-
-          <div class="grid-3" id="upcoming-projects-grid"></div>
+        <div class="grid-3" id="upcoming-projects-grid"></div>
       </div>
     </section>
   </main>
 
+  <!-- PDF Booklet Modal -->
   <div id="booklet-modal" class="modal" role="dialog" aria-modal="true" aria-label="2 Ironmans in 2 Days Booklet">
     <div class="modal-box pdf-box">
       <div class="modal-bar">
@@ -101,7 +99,8 @@
     </div>
   </div>
 
-  <div id="project-studio-modal" class="modal" role="dialog" aria-modal="true" aria-label="Add Project">
+  <!-- Coach-Only Add/Edit Project Modal -->
+  <div id="project-studio-modal" class="modal" role="dialog" aria-modal="true" aria-label="Add or Edit Project">
     <div class="modal-box">
       <div class="modal-bar">
         <strong>Coach Studio — Add Project</strong>
@@ -125,6 +124,7 @@
       </div>
     </div>
   </div>
+
   <div class="toast" id="toast"></div>
 
   <footer class="site-footer">
@@ -139,8 +139,8 @@
       </div>
     </div>
   </footer>
+
   <script src="js/main.js"></script>
   <script src="js/projects.js"></script>
-
 </body>
 </html>
