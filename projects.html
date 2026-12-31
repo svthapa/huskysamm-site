@@ -64,30 +64,20 @@
           </div>
         </div>
 
-        <div class="grid-2">
-          <article class="card">
-            <div class="card-img"><img src="assets/images/project7.jpeg" alt="7 Half Marathons in 7 Days" /></div>
-            <div class="card-body">
-              <span class="tag">October 2026</span>
-              <h3>7 Half Marathons in 7 Days</h3>
-              <p>Seven consecutive days of 13.1 miles stacked on top of daily life and training—finishing Day 7 strong in 1:30:43.</p>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-img contain"><img src="assets/images/project-nepal.JPG" alt="Marathon for Nepal" /></div>
-            <div class="card-body">
-              <span class="tag tag-forest">October 2025 • Fundraiser</span>
-              <h3>Marathon for Nepal</h3>
-              <p>A fundraising marathon dedicated to relief and community support for Nepal GenZ protest efforts. Raised over $1,600 in a week.</p>
-            </div>
-          </article>
-        </div>
+        <div class="grid-2" id="completed-projects-grid"></div>
       </div>
     </section>
 
     <section class="section-alt">
       <div class="container">
         <div class="section-head">
+          <!-- Inside your Upcoming Projects .section-head buttons area, add the 2 hidden Coach-Only buttons: -->
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button id="open-project-studio-btn" class="btn btn-dark btn-sm coach-only" style="display:none;" type="button">+ Add Project</button>
+            <button id="export-projects-btn" class="btn btn-outline btn-sm coach-only" style="display:none;" type="button">Download projects.json</button>
+            <a href="/contact" class="btn btn-primary btn-sm">Sponsor a Project →</a>
+          </div>
+
           <div>
             <span class="eyebrow">Next Up</span>
             <h2>Upcoming Projects</h2>
@@ -95,11 +85,8 @@
           </div>
           <a href="/contact" class="btn btn-primary btn-sm">Sponsor a Project →</a>
         </div>
-        <div class="grid-3">
-          <div class="card"><div class="card-body"><span class="tag">2027 Goal</span><h3>Sub-3:00 Marathon</h3><p>A focused speed and threshold block aiming to break 3 hours while keeping my hybrid lifting foundation intact.</p></div></div>
-          <div class="card"><div class="card-body"><span class="tag tag-forest">In Planning</span><h3>Multi-Day Ultra Challenge</h3><p>Next community-backed endurance project—details, route, and cause partner launching soon.</p></div></div>
-          <div class="card"><div class="card-body"><span class="tag">Long-Term</span><h3>4,000+ Pull-Up Build</h3><p>Documenting connective tissue prehab and high-volume bodyweight strength alongside ultra mileage.</p></div></div>
-        </div>
+
+          <div class="grid-3" id="upcoming-projects-grid"></div>
       </div>
     </section>
   </main>
@@ -113,6 +100,33 @@
       <iframe src="assets/booklets/2XIMEndureBeyondBorders.pdf" title="2 Ironmans in 2 Days Booklet"></iframe>
     </div>
   </div>
+
+  <div id="project-studio-modal" class="modal" role="dialog" aria-modal="true" aria-label="Add Project">
+    <div class="modal-box">
+      <div class="modal-bar">
+        <strong>Coach Studio — Add Project</strong>
+        <button id="close-project-studio-modal" class="btn btn-outline-light btn-sm" type="button">Close ✕</button>
+      </div>
+      <div class="modal-content">
+        <form id="add-project-form">
+          <div class="form-grid">
+            <div class="form-group full"><label for="pr-title">Project Title</label><input id="pr-title" required placeholder="e.g., New Year’s Day: Marathon + 1,000 Pull-Ups" /></div>
+            <div class="form-group"><label for="pr-status">Status</label><select id="pr-status"><option value="upcoming">Upcoming</option><option value="completed">Completed</option></select></div>
+            <div class="form-group"><label for="pr-badge">Date / Tag</label><input id="pr-badge" required placeholder="e.g., Jan 1, 2027 • Hybrid Challenge" /></div>
+            <div class="form-group"><label for="pr-metric">Key Metric (Optional)</label><input id="pr-metric" placeholder="e.g., 26.2 Miles + 1,000 Pull-Ups" /></div>
+            <div class="form-group"><label for="pr-image">Image Path (Optional)</label><input id="pr-image" placeholder="e.g., assets/images/my-project.jpg" /></div>
+            <div class="form-group full"><label for="pr-desc">Description</label><textarea id="pr-desc" rows="3" required placeholder="Describe the challenge, goal, or cause..."></textarea></div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+            <button type="submit" class="btn btn-primary">Add Project to Preview →</button>
+            <button id="reset-projects-btn" type="button" class="btn btn-ghost btn-sm">Reset Local Drafts</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
@@ -126,5 +140,7 @@
     </div>
   </footer>
   <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+
 </body>
 </html>

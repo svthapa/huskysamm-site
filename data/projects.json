@@ -1,0 +1,59 @@
+{
+  "last_updated": "2026-12-30",
+  "completed": [
+    {
+      "id": "proj-7hm",
+      "title": "7 Half Marathons in 7 Days",
+      "badge": "October 2026",
+      "metric": "91.7 Miles • 1:30:43 Day 7",
+      "description": "Seven consecutive days of 13.1 miles stacked on top of daily life and training—finishing Day 7 strong in 1:30:43.",
+      "image": "assets/images/project7.jpeg",
+      "contain": false,
+      "accent": "orange"
+    },
+    {
+      "id": "proj-nepal",
+      "title": "Marathon for Nepal",
+      "badge": "October 2025 • Fundraiser",
+      "metric": "$1,600+ Raised in 1 Week",
+      "description": "A fundraising marathon dedicated to relief and community support for Nepal GenZ protest efforts. Raised over $1,600 in a week.",
+      "image": "assets/images/project-nepal.JPG",
+      "contain": true,
+      "accent": "forest"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "proj-nyd-1000",
+      "title": "New Year’s Day: Marathon + 1,000 Pull-Ups",
+      "badge": "Jan 1, 2027 • Hybrid Challenge",
+      "metric": "26.2 Miles + 1,000 Pull-Ups",
+      "description": "Kicking off 2027 by stacking a full 26.2-mile marathon and 1,000 pull-ups on New Year’s Day—putting hybrid endurance and upper-body durability to the ultimate test.",
+      "accent": "orange"
+    },
+    {
+      "id": "proj-sub3",
+      "title": "Sub-3:00 Marathon",
+      "badge": "2027 Goal",
+      "metric": "3:07:36 → Sub-3:00",
+      "description": "A focused speed and threshold block aiming to break 3 hours while keeping my hybrid lifting foundation intact.",
+      "accent": "orange"
+    },
+    {
+      "id": "proj-ultra",
+      "title": "Multi-Day Ultra Challenge",
+      "badge": "In Planning",
+      "metric": "Cause-Driven Endurance",
+      "description": "Next community-backed endurance project—details, route, and cause partner launching soon.",
+      "accent": "forest"
+    },
+    {
+      "id": "proj-4000-pullups",
+      "title": "4,000+ Pull-Up Build",
+      "badge": "Long-Term",
+      "metric": "4,000+ Reps",
+      "description": "Documenting connective tissue prehab and high-volume bodyweight strength alongside ultra mileage.",
+      "accent": "orange"
+    }
+  ]
+}
