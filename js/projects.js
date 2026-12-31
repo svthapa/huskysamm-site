@@ -3,9 +3,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const upGrid = document.getElementById('upcoming-projects-grid');
   if (!compGrid && !upGrid) return;
 
-  const COACH_KEY = 'huskysamm';
-  const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
-  const isCoach = isLocal || new URLSearchParams(window.location.search).get('coach') === COACH_KEY;
+  // Coach Mode: localhost only (hidden on live domain)
+  const isCoach = ['localhost', '127.0.0.1'].includes(window.location.hostname);
   if (isCoach) {
     document.querySelectorAll('.coach-only').forEach((el) => {
       el.style.display = el.tagName === 'DIV' ? 'flex' : 'inline-flex';
@@ -15,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const STORAGE_KEY = 'huskysamm_projects_drafts_v1';
   let serverData = { last_updated: '', completed: [], upcoming: [] };
   let projectsData = { last_updated: '', completed: [], upcoming: [] };
-  let editingRef = null; // { status: 'upcoming' | 'completed', id: string } | null
+  let editingRef = null;
 
   const escapeHtml = (str) =>
     String(str || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
@@ -96,7 +95,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  // Delegated Edit & Remove handlers (Coach-only)
   document.body.addEventListener('click', (e) => {
     if (!isCoach) return;
     const editBtn = e.target.closest('.edit-project-btn');
@@ -108,15 +106,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (removeBtn) {
       const target = (projectsData.upcoming || []).find((pr) => pr.id === removeBtn.dataset.id);
       if (!target) return;
-      const confirmed = window.confirm(`Remove "${target.title}" from Upcoming Projects?`);
-      if (!confirmed) return;
+      if (!window.confirm(`Remove "${target.title}" from Upcoming Projects?`)) return;
 
       projectsData.upcoming = (projectsData.upcoming || []).filter((pr) => pr.id !== removeBtn.dataset.id);
       persist();
       render();
       showToast('Upcoming project removed. Click Download projects.json to save.');
     }
-
   });
 
   fetch('data/projects.json')
@@ -124,7 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
     .then((data) => {
       serverData = data;
       try {
-        const local = localStorage.getItem(STORAGE_KEY);
+        const local = isCoach ? localStorage.getItem(STORAGE_KEY) : null;
         projectsData = local ? JSON.parse(local) : JSON.parse(JSON.stringify(data));
       } catch (e) {
         projectsData = JSON.parse(JSON.stringify(data));
