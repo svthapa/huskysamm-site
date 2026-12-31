@@ -4,14 +4,26 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!compGrid && !upGrid) return;
 
   // Coach Mode: localhost only (hidden on live domain)
-  const COACH_KEY = 'huskysamm'; // change to your own private key
+  const COACH_KEY = 'huskysamm'; // change to your own key
   const params = new URLSearchParams(window.location.search);
-  const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+  const isLocal = ['localhost', '127.0.0.1', '::1', '0.0.0.0'].includes(window.location.hostname);
   const hasKey = params.get('coach') === COACH_KEY;
-  const isCoach = isLocal || hasKey;
 
-  if (hasKey && window.history.replaceState) {
-    window.history.replaceState({}, '', window.location.pathname);
+  if (hasKey) {
+    try { sessionStorage.setItem('huskysamm_coach', '1'); } catch (e) {}
+    if (window.history.replaceState) {
+      window.history.replaceState({}, '', window.location.pathname);
+    }
+  }
+
+  let savedSession = false;
+  try { savedSession = sessionStorage.getItem('huskysamm_coach') === '1'; } catch (e) {}
+
+  const isCoach = isLocal || hasKey || savedSession;
+  if (isCoach) {
+    document.querySelectorAll('.coach-only').forEach((el) => {
+      el.style.display = el.tagName === 'DIV' ? 'flex' : 'inline-flex';
+    });
   }
 
 
