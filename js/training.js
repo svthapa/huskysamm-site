@@ -1,6 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
   const plansGrid = document.getElementById('plans-grid');
   const tipsGrid = document.getElementById('tips-grid');
+  const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+  const params = new URLSearchParams(window.location.search);
+  const isCoach = isLocal || params.get('coach') === 'huskysamm';
+
+  if (isCoach) {
+    document.querySelectorAll('.coach-only').forEach((el) => {
+      el.style.display = el.tagName === 'DIV' ? 'flex' : 'inline-flex';
+    });
+  }
+
   if (!plansGrid && !tipsGrid) return;
 
   const STORAGE_KEY = 'huskysamm_training_drafts_v1';
